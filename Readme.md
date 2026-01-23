@@ -6,7 +6,11 @@ This project implements a Deep Learning model to perform Sentiment Analysis on t
 
 Key Features End-to-End NLP Pipeline: 
 
-From tokenization and padding to inference.Advanced Architecture: Integrates Bidirectional LSTMs to capture context from both past and future states.Self-Attention Layer: Dynamically weighs the importance of different words in the review to improve classification accuracy.High Accuracy: Achieved 89.16% accuracy on the unseen test set.🛠️ Tech StackLanguage: PythonDeep Learning: TensorFlow, KerasData Manipulation: Pandas, NumPyPreprocessing: Keras Tokenizer, Pad SequencesDataset: Kaggle API (IMDB 50K Movie Reviews)
+From tokenization and padding to inference.Advanced Architecture: Integrates Bidirectional LSTMs to capture context from both past and future states.Self-Attention Layer: Dynamically weighs the importance of different words in the review to improve classification accuracy.High Accuracy: Achieved 89.16% accuracy on the unseen test set.
+
+Tech Stack: 
+
+PythonDeep Learning: TensorFlow, KerasData Manipulation: Pandas, NumPyPreprocessing: Keras Tokenizer, Pad SequencesDataset: Kaggle API (IMDB 50K Movie Reviews)
 
 
 Model Architecture: 
